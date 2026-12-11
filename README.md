@@ -8,6 +8,12 @@
 联系方式 @wangdage1949
 支持实时变脸+实时变声
 
+<img width="1282" height="852" alt="image" src="https://github.com/user-attachments/assets/db373350-607b-4837-9539-8da36c00d9ee" />
+<img width="1282" height="852" alt="image" src="https://github.com/user-attachments/assets/73663670-196c-4178-8aa3-b6fb24448f26" />
+<img width="1280" height="846" alt="image" src="https://github.com/user-attachments/assets/3a73460e-3d13-442d-8200-553389f1e067" />
+
+
+
 
 ---
 
