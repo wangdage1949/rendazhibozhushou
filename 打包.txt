@@ -1,0 +1,16 @@
+:: 1) 免安装版  → dist\直播配音助手\
+C:\Python314\python.exe build.py
+
+:: 2) 单文件版  → dist_onefile\直播配音助手.exe
+C:\Python314\python.exe build.py --onefile
+
+:: 3) 安装程序  → dist_setup\直播配音助手_安装程序.exe
+::    ⚠️ 必须在第 1 步之后
+C:\Python314\python.exe tools\build_installer.py
+
+:: 4) macOS 源码包
+C:\Python314\python.exe tools\make_package.py
+
+:: 5) 注册机（没改过可跳过）
+C:\Python314\python.exe tools\build_keygen.py
+

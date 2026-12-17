@@ -1,0 +1,68 @@
+# ---------- 打包产物（体积大，不进仓库）----------
+输出/
+dist/
+dist_*/
+build/
+build_*/
+spec/
+spec_*/
+*.spec
+*.exe
+*.zip
+*.dmg
+*.pkg
+*.app
+*.msi
+
+# ---------- 运行数据（含 API Key / 授权码，绝对不能上传）----------
+data/
+config.json
+license.json
+license_key.txt
+license_private.key
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---------- 编辑器 / 系统 ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 日志 / 临时文件 ----------
+*.log
+crash.log
+*.bak
+~$*
+
+# ---------- 内部工具目录 ----------
+.workbuddy-ai/
+
+# 随机取脸的缓存
+assets/cache/
+
+# ---------- 大文件 / 隐私素材（绝对不上传）----------
+models/
+照片/
+素材库/
+配件/
+训练/
+卖家手册.md
+*.onnx
+*.wav
+*.pth
+*.index
+NVIDIA Corporation/
+换脸诊断结果.png
+贴片诊断结果.png
