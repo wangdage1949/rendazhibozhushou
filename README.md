@@ -497,3 +497,6 @@ PPT 生成：可用
 ---
 
 *本文档对应 仁达直播配音助手 V1.5.21*
+
+
+https://github.com/wangdage1949/rendazhibozhushou/releases/tag/V1.15.01
